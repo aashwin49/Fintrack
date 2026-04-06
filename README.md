@@ -1,16 +1,33 @@
-# React + Vite
+## FinTrack – Personal Finance Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and clean financial dashboard to track income, expenses, and overall balance.
 
-Currently, two official plugins are available:
+Built using React, Tailwind CSS, and Recharts.  
+No backend — all data is stored in the browser using localStorage.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Track income and expenses
+- View total balance
+- Add and delete transactions
+- Filter transactions (income / expense)
+- Dashboard with charts
+- Insights with category-wise breakdown
+- Dark mode support
+- Export transactions to CSV
+- Fully responsive design
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- React (Vite)
+- Tailwind CSS
+- Recharts
+- Lucide Icons
+- localStorage (for data persistence)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Installation & Running
+Clone the repository:
+
+```bash
+git clone https://github.com/aashwin49/Fintrack.git
+cd Fintrack
